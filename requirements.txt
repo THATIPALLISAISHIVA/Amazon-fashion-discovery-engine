@@ -1,0 +1,37 @@
+# Core Data Science Libraries
+numpy
+pandas
+scipy
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Image Processing
+Pillow
+
+# Web Scraping & HTTP
+requests
+beautifulsoup4
+
+# Natural Language Processing
+nltk
+
+# Machine Learning
+scikit-learn
+
+# Deep Learning
+tensorflow
+keras
+
+# Word Embeddings
+gensim
+
+# Jupyter
+jupyter
+notebook
+ipykernel
+
+# Utilities
+tqdm
